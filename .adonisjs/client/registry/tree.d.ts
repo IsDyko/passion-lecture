@@ -8,14 +8,14 @@ export interface ApiDefinition {
     }
     accessTokens: {
       store: typeof routes['auth.access_tokens.store']
+      destroy: typeof routes['auth.access_tokens.destroy']
     }
   }
-  profile: {
+  account: {
     profile: {
-      show: typeof routes['profile.profile.show']
-    }
-    accessTokens: {
-      destroy: typeof routes['profile.access_tokens.destroy']
+      show: typeof routes['account.profile.show']
+      update: typeof routes['account.profile.update']
+      destroy: typeof routes['account.profile.destroy']
     }
   }
 }

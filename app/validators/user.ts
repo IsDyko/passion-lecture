@@ -31,3 +31,25 @@ export const loginValidator = vine.create({
   email: email(),
   password: vine.string(),
 })
+
+export const updateProfileValidator = vine.withMetaData<{ userId: number }>().create({
+  username: username()
+    .unique({
+      table: 'users',
+      column: 'username',
+      filter: (db, _value, field) => {
+        db.whereNot('id', field.meta.userId)
+      },
+    })
+    .optional(),
+
+  email: email()
+    .unique({
+      table: 'users',
+      column: 'email',
+      filter: (db, _value, field) => {
+        db.whereNot('id', field.meta.userId)
+      },
+    })
+    .optional(),
+})

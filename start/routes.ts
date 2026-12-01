@@ -21,6 +21,7 @@ router
       .group(() => {
         router.post('signup', [controllers.NewAccount, 'store'])
         router.post('login', [controllers.AccessTokens, 'store'])
+        router.post('logout', [controllers.AccessTokens, 'destroy']).use(middleware.auth())
       })
       .prefix('auth')
       .as('auth')
@@ -28,10 +29,11 @@ router
     router
       .group(() => {
         router.get('profile', [controllers.Profile, 'show'])
-        router.post('logout', [controllers.AccessTokens, 'destroy'])
+        router.patch('profile', [controllers.Profile, 'update'])
+        router.delete('profile', [controllers.Profile, 'destroy'])
       })
       .prefix('account')
-      .as('profile')
+      .as('account')
       .use(middleware.auth())
   })
   .prefix('/api/v1')

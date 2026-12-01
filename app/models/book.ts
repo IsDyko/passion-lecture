@@ -25,7 +25,7 @@ export default class Book extends BookSchema {
   declare ratings: HasMany<typeof Rating>
 
   @manyToMany(() => User, {
-    pivotTable: 'book_user',
+    pivotTable: 'book_users',
     pivotTimestamps: {
       createdAt: 'created_at',
       updatedAt: false,

@@ -14,7 +14,7 @@ export default class User extends compose(UserSchema, withAuthFinder(hash)) {
   declare currentAccessToken?: AccessToken
 
   get initials() {
-    return this.username.slice(0, 2).toUpperCase()
+    return this.username?.slice(0, 2).toUpperCase()
   }
 
   @hasMany(() => Comment)
@@ -24,7 +24,7 @@ export default class User extends compose(UserSchema, withAuthFinder(hash)) {
   declare ratings: HasMany<typeof Rating>
 
   @manyToMany(() => Book, {
-    pivotTable: 'book_user',
+    pivotTable: 'book_users',
     pivotTimestamps: {
       createdAt: 'created_at',
       updatedAt: false,

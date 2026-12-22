@@ -25,6 +25,8 @@ export default class extends BaseSchema {
         .onDelete('CASCADE')
         .onUpdate('CASCADE')
 
+      table.unique(['user_id', 'book_id'])
+
       table.timestamp('created_at').notNullable()
       table.timestamp('updated_at')
     })

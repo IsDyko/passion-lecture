@@ -1,0 +1,145 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "titre": "One Piece - Tome 1",
+      "categorie": "Manga",
+      "nombrePages": 208,
+      "extrait": "https://www.sunflowernsa.com/uploads/30/NDSUA1995SunflowerProductionGuide_2020HighRes.pdf",
+      "resume": "Monkey D. Luffy rêve de devenir le roi des pirates et part à la recherche du légendaire trésor One Piece.",
+      "auteur": {
+        "nom": "Oda",
+        "prenom": "Eiichiro"
+      },
+      "editeur": "Glénat",
+      "anneeEdition": 2000,
+      "appreciations": [5, 5, 4, 5, 5],
+      "dateAjout": "2026-10-30T09:30:00+01:00",
+      "commentaires": ["Un excellent début de série.", "Très drôle et captivant."],
+      "imageCouverture": "https://media.payot.ch/images/9782723488525/9782723488525_vue1.jpg?t=1776763630"
+    },
+    {
+      "id": 2,
+      "titre": "Harry Potter à l'école des sorciers",
+      "categorie": "Roman",
+      "nombrePages": 320,
+      "extrait": "https://www.sunflowernsa.com/uploads/30/NDSUA1995SunflowerProductionGuide_2020HighRes.pdf",
+      "resume": "Harry Potter découvre le jour de ses onze ans qu'il est un sorcier et rejoint l'école de magie Poudlard.",
+      "auteur": {
+        "nom": "Rowling",
+        "prenom": "J. K."
+      },
+      "editeur": "Gallimard",
+      "anneeEdition": 1998,
+      "appreciations": [5, 4, 5, 5],
+      "dateAjout": "2026-09-30T09:30:00+01:00",
+      "commentaires": ["Un classique de la fantasy.", "Très agréable à lire."],
+      "imageCouverture": "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/32/d5/ef/15717682/1507-1/tsp20260913170759/Harry-Potter-a-l-ecole-des-sorciers.jpg"
+    },
+    {
+      "id": 3,
+      "titre": "Astérix le Gaulois",
+      "categorie": "Bande dessinée",
+      "nombrePages": 48,
+      "extrait": "https://www.sunflowernsa.com/uploads/30/NDSUA1995SunflowerProductionGuide_2020HighRes.pdf",
+      "resume": "Astérix et Obélix vivent dans un village gaulois qui résiste encore et toujours à l'envahisseur romain.",
+      "auteur": {
+        "nom": "Goscinny",
+        "prenom": "René"
+      },
+      "editeur": "Hachette",
+      "anneeEdition": 1961,
+      "appreciations": [4, 5],
+      "dateAjout": "2025-01-02T09:30:00+01:00",
+      "commentaires": ["Toujours aussi drôle.", "Une BD incontournable."],
+      "imageCouverture": "https://asterix.com/wp-content/uploads/2024/09/album-asterix-le-gaulois.png"
+    },
+    {
+      "id": 4,
+      "titre": "Le Petit Prince",
+      "categorie": "Livre",
+      "nombrePages": 96,
+      "extrait": "https://www.sunflowernsa.com/uploads/30/NDSUA1995SunflowerProductionGuide_2020HighRes.pdf",
+      "resume": "Un aviateur rencontre dans le désert un jeune prince venu d'une autre planète qui lui raconte son voyage.",
+      "auteur": {
+        "nom": "de Saint-Exupéry",
+        "prenom": "Antoine"
+      },
+      "editeur": "Gallimard",
+      "anneeEdition": 1946,
+      "appreciations": [5, 5, 2, 2],
+      "dateAjout": "2026-05-24T09:30:00+01:00",
+      "commentaires": [
+        "Une histoire magnifique.",
+        "Simple mais très profonde.",
+        "Tom : Il est bien comme dirait le big D",
+        "grg : rgegegreg"
+      ],
+      "imageCouverture": "https://images.noosfere.org/couv/g/gallimard010502-1991.jpg"
+    },
+    {
+      "id": 5,
+      "titre": "Dragon Ball - Tome 1",
+      "categorie": "Manga",
+      "nombrePages": 192,
+      "extrait": "https://www.sunflowernsa.com/uploads/30/NDSUA1995SunflowerProductionGuide_2020HighRes.pdf",
+      "resume": "Son Goku rencontre Bulma et part avec elle à la recherche des sept Dragon Balls capables d'exaucer un souhait.",
+      "auteur": {
+        "nom": "Toriyama",
+        "prenom": "Akira"
+      },
+      "editeur": "Glénat",
+      "anneeEdition": 1993,
+      "appreciations": [5, 4, 5],
+      "dateAjout": "2026-10-29T09:30:00+01:00",
+      "commentaires": ["Un manga culte.", "Très bon mélange d'aventure et d'humour."],
+      "imageCouverture": "https://thumb.wikimedia.org/wikipedia/it/thumb/3/3f/Dragon_Ball_cover_1.jpg/960px-Dragon_Ball_cover_1.jpg?utm_source=it.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": 6,
+      "titre": "1984",
+      "categorie": "Roman",
+      "nombrePages": 352,
+      "extrait": "https://www.sunflowernsa.com/uploads/30/NDSUA1995SunflowerProductionGuide_2020HighRes.pdf",
+      "resume": "Dans une société totalitaire surveillée par Big Brother, Winston Smith commence à remettre en question le système.",
+      "auteur": {
+        "nom": "Orwell",
+        "prenom": "George"
+      },
+      "editeur": "Gallimard",
+      "anneeEdition": 1950,
+      "appreciations": [5, 4, 5],
+      "dateAjout": "2026-04-04T09:30:00+01:00",
+      "commentaires": ["Un roman marquant.", "Très intéressant sur la surveillance et le pouvoir."],
+      "imageCouverture": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/1984JLH1.jpg/250px-1984JLH1.jpg"
+    },
+    {
+      "id": 7,
+      "auteur": {
+        "nom": "fleur",
+        "prenom": "jaune"
+      },
+      "titre": "sunflower",
+      "categorie": "Roman",
+      "nombrePages": 2000,
+      "extrait": "https://www.sunflowernsa.com/uploads/30/NDSUA1995SunflowerProductionGuide_2020HighRes.pdf",
+      "resume": "Le tournesol (Helianthus annuus) est une plante originaire d’Amérique du Nord, facilement reconnaissable à sa grande fleur jaune qui suit généralement la direction du soleil lorsqu’elle est jeune. Il peut atteindre plusieurs mètres de hauteur et possède une longue tige ainsi que de grandes feuilles.",
+      "editeur": "Plantes",
+      "anneeEdition": 2004,
+      "appreciations": [],
+      "commentaires": [],
+      "dateAjout": "2023-10-30T09:30:00+01:00",
+      "imageCouverture": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Helianthus_annuus_0001.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "test@test.ch",
+      "username": "admin",
+      "pwdHash": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+      "role": "admin",
+      "books": [4, 5, 1, 3, 2]
+    }
+  ]
+}
